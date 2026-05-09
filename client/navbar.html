@@ -1,0 +1,27 @@
+<!-- navbar.html -->
+<nav>
+  <a href="index.html" class="nav-brand logo-wrap">
+    <img src="assets/logo.png" class="logo">
+    Smart<span>Cart</span>
+  </a>
+
+  <div class="nav-links">
+    <a href="index.html">Shop</a>
+    <a href="cart.html" class="cart-badge">
+      Cart
+      <span class="cart-count" id="nav-cart-count" style="display:none">0</span>
+    </a>
+    <a href="orders.html">Orders</a>
+    <span id="admin-nav-link" style="display:none">
+      <a href="admin.html">Admin</a>
+    </span>
+  </div>
+
+  <div class="nav-user">
+    <button onclick="toggleTheme()" class="btn btn-outline btn-sm">🌙</button>
+
+    <span id="user-name-nav"></span>
+    <button class="btn-logout" id="logout-btn" onclick="logout()">Sign out</button>
+    <a href="login.html" class="btn btn-outline btn-sm" id="login-nav-btn">Sign in</a>
+  </div>
+</nav>
